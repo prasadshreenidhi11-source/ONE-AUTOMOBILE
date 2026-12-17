@@ -1,17 +1,41 @@
-# React + Vite
+# ONE Automobile
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> A one-page automotive brand site: one vision, one automobile.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_site-2ea44f?style=for-the-badge)](https://one-automobile.vercel.app) ![Stack](https://img.shields.io/badge/Built_with-React-61DAFB?style=for-the-badge)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Preview
 
-## React Compiler
+<img width="1890" height="971" alt="ONE Automobile hero section" src="https://github.com/user-attachments/assets/31d209af-181a-4059-ac90-4098e01e966b" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About
 
-## Expanding the Oxlint configuration
+A landing page that presents the brand's story, focus and mission.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-<img width="1890" height="971" alt="image" src="https://github.com/user-attachments/assets/31d209af-181a-4059-ac90-4098e01e966b" />
+## Features
+
+- Hero with brand statement
+- Vision story and mission sections
+- Feature focus areas
+- Rider and driver testimonials and closing call to action
+
+## Tech stack
+
+React · Vite · Tailwind CSS
+
+## Run it locally
+
+Requires Node.js 20 or newer.
+
+```bash
+git clone https://github.com/prasadshreenidhi11-source/ONE-AUTOMOBILE.git
+cd ONE-AUTOMOBILE
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173.
+
+## Author
+
+**Shreenidhi Prasad** · [GitHub](https://github.com/prasadshreenidhi11-source)
